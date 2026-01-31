@@ -32,7 +32,6 @@ jspm_packages/
 test-results/
 playwright-report/
 playwright/.cache/
-/blob-report/
 
 # Optional npm cache directory
 .npm
@@ -49,52 +48,6 @@ playwright/.cache/
 # Yarn
 .yarn-integrity
 .yarn/cache
-.yarn/unplugged
-.yarn/build-state.yml
-.yarn/install-state.gz
-.pnp.*
-
-# Environment files
-.env
-.env.local
-.env.*.local
-
-# OS files
-.DS_Store
-Thumbs.db
-*.swp
-*.swo
-*~
-
-# IDE
-.vscode/
-.idea/
-*.code-workspace
-*.sublime-project
-*.sublime-workspace
-
-# Build outputs
-dist/
-build/
-out/
-
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-venv/
-env/
-ENV/
-
-# Excel files (test reports - to be committed manually)
-IT23587106_TestCases.xlsx
-
-# Temporary files
-tmp/
-temp/
-*.tmp
 .yarn/unplugged
 .yarn/build-state.yml
 .yarn/install-state.gz

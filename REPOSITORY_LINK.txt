@@ -1,62 +1,23 @@
-# GitHub Repository Link - IT23587106
+# GitHub Repository Link
 
-**Repository Name**: it23564336
-**Repository URL**: https://github.com/sasti005/it23564336
-**GitHub Username**: sasti005
+**Repository URL**: [Update with your GitHub repository URL after creation]
 
-## Setup Instructions
+## How to Update This File
 
-1. **Create GitHub Repository**
-   - Go to [github.com/new](https://github.com/new)
-   - Repository name: `IT23587106`
-   - Description: `Automated testing suite for Tamil transliteration (IT3040 Assignment)`
-   - Visibility: **PUBLIC** (Required for evaluation)
-   - Do NOT initialize with README/gitignore (we have our own)
-   - Click "Create repository"
-
-2. **Initialize Local Repository**
+1. Create a new repository on GitHub (name: `tamil-transliteration-testing`)
+2. Make it PUBLIC
+3. Push the code to GitHub using:
    ```bash
-   cd c:\Users\shanm\Desktop\it23564336
-   git init
-   git add .
-   git commit -m "Initial commit: Tamil transliteration test suite IT23587106"
+   git remote add origin https://github.com/YOUR_USERNAME/tamil-transliteration-testing.git
    git branch -M main
-   git remote add origin https://github.com/YOUR_USERNAME/IT23587106.git
    git push -u origin main
    ```
+4. Replace the URL above with your actual repository URL
+5. Commit and push this updated file
 
-3. **Update This File**
-   - Replace `YOUR_USERNAME` with your GitHub username
-   - Save and commit: `git add REPOSITORY_LINK.txt && git commit -m "Update repo link" && git push`
+## Repository Requirements
 
-## Repository Contents
-
-✅ Playwright test automation project  
-✅ 35 comprehensive test cases (24 positive + 10 robustness + 1 UI)  
-✅ Complete README with installation & execution instructions  
-✅ .gitignore for Node.js/Playwright projects  
-✅ Excel test case report generator  
-✅ Page Object Model implementation  
-
-## Repository Requirements Status
-
-✅ PUBLIC repository (required for evaluation)  
-✅ Clear README.md with setup instructions  
-✅ All source code included  
-✅ Git history preserved  
-✅ Proper .gitignore file  
-✅ No credentials in repository  
-
-## Submission Checklist
-
-Before submitting assignment:
-- [ ] Repository is PUBLIC
-- [ ] All tests run successfully (`npm test`)
-- [ ] HTML report generates (`npx playwright show-report`)
-- [ ] Excel report generates (`python create_excel_report.py`)
-- [ ] README is clear and complete
-- [ ] This file contains actual GitHub URL
-- [ ] Repository link is accessible during evaluation
+✅ Must be PUBLIC (for evaluation)
 ✅ Must contain all test files from /tests directory
 ✅ Must contain package.json, tsconfig.json, playwright.config.ts
 ✅ Must contain README.md with setup instructions
