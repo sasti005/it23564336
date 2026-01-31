@@ -1,7 +1,8 @@
 # GitHub Repository Link - IT23587106
 
-**Repository Name**: IT23587106
-**Repository URL**: https://github.com/YOUR_USERNAME/IT23587106
+**Repository Name**: it23564336
+**Repository URL**: https://github.com/sasti005/it23564336
+**GitHub Username**: sasti005
 
 ## Setup Instructions
 
